@@ -12,6 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.7"
+    "astro": "^6.1.7",
+    "decap-cms-app": "^3.12.1"
   }
 }
